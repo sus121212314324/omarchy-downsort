@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sus.downsort",
+  "name": "Download Sorter",
+  "version": "1.0.0",
+  "author": "sus",
+  "description": "Sorts new downloads into Videos, Pictures, Documents and Archives",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Download Sorter",
+    "description": "Sorts new downloads into Videos, Pictures, Documents and Archives",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
