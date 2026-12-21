@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "sus.downsort",
   "name": "Download Sorter",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "sus",
   "description": "Sorts new downloads into Videos, Pictures, Documents and Archives",
   "kinds": ["bar-widget"],

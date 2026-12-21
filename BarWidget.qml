@@ -18,8 +18,12 @@ import qs.Ui
 BarWidget {
   id: root
   moduleName: "sus.downsort"
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  // One icon slot. On a vertical bar (left/right edge, Omarchy 4.5+) the
+  // widget spans the bar's width and takes an icon's height; on a horizontal
+  // bar it is the other way round. A fixed-size icon never grows, so
+  // root.fixedEdge needs no handling.
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? button.implicitHeight : root.barSize
 
   readonly property string home: Quickshell.env("HOME") || ""
   readonly property string stateDir: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/sus.downsort"

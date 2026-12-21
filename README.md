@@ -33,3 +33,7 @@ Nothing else is needed: it uses `inotifywait` and `flock`, which come with Omarc
 - When it is off, nothing runs and downloads stay where they land. If sorting fails three times in a row, or the folder cannot be watched, it turns itself off, the icon turns red, and a notification says so.
 
 The interface is in English and Russian.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
